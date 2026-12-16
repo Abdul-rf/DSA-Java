@@ -32,3 +32,9 @@ public class reverseArray {
         sc.close();    
     }
 }
+
+
+//git status
+//git add .
+//git commit -m "Day 2 - Array problems"
+//git push
